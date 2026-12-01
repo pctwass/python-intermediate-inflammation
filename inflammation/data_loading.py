@@ -12,6 +12,10 @@ class DataLoader():
         self.file_extension = None
 
 
+    def load_inflammation_data(self) -> list[np.ndarray[float]]:
+        raise NotImplementedError()
+
+
     def get_data_file_paths(self) -> list[np.ndarray[float]]:
         if self.file_extension == None:
             raise Exception(f"A file type should be defined to load in data.")
